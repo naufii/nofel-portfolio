@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "memristor-gesture-rc",
+    "title": "Memristor-based Gesture Recognition & Reservoir Computing",
+    "tag": "Research / Reservoir Computing",
+    "short": "Reservoir computing pipeline for tactile/gesture recognition; dataset, reservoir design, and low-power readout.",
+    "repo": ""
+  },
+  {
+    "slug": "rram-modelling",
+    "title": "Numerical Modelling of RRAM (COMSOL)",
+    "tag": "Device Modelling",
+    "short": "COMSOL multiphysics modelling of RRAM devices, parameter sweeps and visualization.",
+    "repo": ""
+  },
+  {
+    "slug": "approx-multiplier",
+    "title": "16-bit Approximate Multiplier",
+    "tag": "VLSI / Cadence",
+    "short": "Hardware efficient approximate multiplier with RTL and Cadence verification flows.",
+    "repo": ""
+  },
+  {
+    "slug": "sewage-gas-monitor",
+    "title": "Sewage Gas Monitoring System",
+    "tag": "Embedded / IoT",
+    "short": "Arduino + Raspberry Pi gas monitoring prototype with web dashboard.",
+    "repo": ""
+  },
+  {
+    "slug": "photo-filters-opencv",
+    "title": "Photo Filters using Python (OpenCV)",
+    "tag": "Computer Vision",
+    "short": "Face-tracking filters and overlays using OpenCV.",
+    "repo": ""
+  }
+]
